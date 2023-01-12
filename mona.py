@@ -32,6 +32,7 @@ $Revision: 628 $
 $Id: mona.py 628 2022-10-29 16:49:00Z corelanc0d3r $ 
 """
 
+import utils.session
 __VERSION__ = '2.0'
 __REV__ = filter(str.isdigit, '$Revision: 628 $')
 __IMM__ = '1.8'
